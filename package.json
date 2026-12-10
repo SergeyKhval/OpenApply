@@ -35,5 +35,5 @@
     "test:rules": "firebase emulators:exec --project openapply-rules-test --only firestore \"pnpm --filter openapply-firestore-rules-tests test\"",
     "build:extension": "pnpm --filter openapply-extension zip"
   },
-  "packageManager": "pnpm@10.34.5+sha512.a4ee05f2f73658255bd6a89859c065a45c28a57daefae2c893a168ee2b73168c37b91e83e57ea67654ad03f03031746430e8bce38e362e042605fb8abc80192e"
+  "packageManager": "pnpm@10.34.10+sha512.d3f54fd81d194586d220d5aeb3989e627aa3cd0ad8a26162bae2a4a6e0a4178d5e99056d8d33f63034b0633da942c7f59f843baba3716a9837a826c9aaa01e4a"
 }
